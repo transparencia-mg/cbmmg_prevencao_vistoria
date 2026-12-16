@@ -4,7 +4,6 @@
   "profile": "data-package",
   "resources": [
     {
-      "description": "Insira a descrição/explicação detalhada deste recurso.",
       "dialect": {
         "delimiter": ";"
       },
@@ -55,8 +54,8 @@
         ]
       },
       "scheme": "file",
-      "title": "Insira um título humanamente legível para este recurso."
+      "title": "Prevenção e Vistoria"
     }
   ],
-  "title": "Cbmmg_prevencao_vistoria"
+  "title": "Prevenção e Vistoria"
 }
