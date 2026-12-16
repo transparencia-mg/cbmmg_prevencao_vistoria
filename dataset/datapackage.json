@@ -1,0 +1,62 @@
+{
+  "name": "cbmmg_prevencao_vistoria",
+  "owner_org": "corpo-de-bombeiros-militar-do-estado-de-minas-gerais",
+  "profile": "data-package",
+  "resources": [
+    {
+      "description": "Insira a descrição/explicação detalhada deste recurso.",
+      "dialect": {
+        "delimiter": ";"
+      },
+      "encoding": "utf-8-sig",
+      "format": "csv",
+      "hashing": "md5",
+      "name": "prevencao_e_vistoria",
+      "path": "data/prevencao_e_vistoria.csv",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {
+            "name": "ano",
+            "type": "integer"
+          },
+          {
+            "name": "mes",
+            "type": "integer"
+          },
+          {
+            "name": "natureza_codigo",
+            "type": "string"
+          },
+          {
+            "name": "natureza_descricao",
+            "type": "string"
+          },
+          {
+            "name": "cdmunicipioibge6",
+            "type": "integer"
+          },
+          {
+            "name": "dsmunicipiouf",
+            "type": "string"
+          },
+          {
+            "name": "rmbh",
+            "type": "string"
+          },
+          {
+            "name": "nome_unidade",
+            "type": "string"
+          },
+          {
+            "name": "quantidade_ocorrencias",
+            "type": "integer"
+          }
+        ]
+      },
+      "scheme": "file",
+      "title": "Insira um título humanamente legível para este recurso."
+    }
+  ],
+  "title": "Cbmmg_prevencao_vistoria"
+}
