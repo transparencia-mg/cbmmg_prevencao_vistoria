@@ -1,0 +1,101 @@
+{
+  "version": "4.16.6",
+  "time": 0.264,
+  "errors": [],
+  "tasks": [
+    {
+      "resource": {
+        "description": "Insira a descrição/explicação detalhada deste recurso.",
+        "dialect": {
+          "delimiter": ";"
+        },
+        "encoding": "utf-8-sig",
+        "format": "csv",
+        "hashing": "md5",
+        "name": "prevencao_e_vistoria",
+        "path": "data/prevencao_e_vistoria.csv",
+        "profile": "tabular-data-resource",
+        "schema": {
+          "fields": [
+            {
+              "name": "ano",
+              "type": "integer"
+            },
+            {
+              "name": "mes",
+              "type": "integer"
+            },
+            {
+              "name": "natureza_codigo",
+              "type": "string"
+            },
+            {
+              "name": "natureza_descricao",
+              "type": "string"
+            },
+            {
+              "name": "cdmunicipioibge6",
+              "type": "integer"
+            },
+            {
+              "name": "dsmunicipiouf",
+              "type": "string"
+            },
+            {
+              "name": "rmbh",
+              "type": "string"
+            },
+            {
+              "name": "nome_unidade",
+              "type": "string"
+            },
+            {
+              "name": "quantidade_ocorrencias",
+              "type": "integer"
+            }
+          ]
+        },
+        "scheme": "file",
+        "title": "Insira um título humanamente legível para este recurso.",
+        "stats": {
+          "hash": "794babab1fa6152fbd5d31d3a4b55f01",
+          "bytes": 1412617,
+          "fields": 9,
+          "rows": 16687
+        }
+      },
+      "time": 0.256,
+      "scope": [
+        "hash-count-error",
+        "byte-count-error",
+        "field-count-error",
+        "row-count-error",
+        "blank-header",
+        "extra-label",
+        "missing-label",
+        "blank-label",
+        "duplicate-label",
+        "incorrect-label",
+        "blank-row",
+        "primary-key-error",
+        "foreign-key-error",
+        "extra-cell",
+        "missing-cell",
+        "type-error",
+        "constraint-error",
+        "unique-error"
+      ],
+      "partial": false,
+      "errors": [],
+      "stats": {
+        "errors": 0
+      },
+      "valid": true
+    }
+  ],
+  "stats": {
+    "errors": 0,
+    "tasks": 1
+  },
+  "valid": true
+}
