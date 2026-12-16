@@ -2,8 +2,7 @@ name: cbmmg_prevencao_vistoria
 owner_org: corpo-de-bombeiros-militar-do-estado-de-minas-gerais
 profile: data-package
 resources:
-  - description: Insira a descrição/explicação detalhada deste recurso.
-    dialect:
+  - dialect:
       delimiter: ;
     encoding: utf-8-sig
     format: csv
@@ -32,5 +31,5 @@ resources:
         - name: quantidade_ocorrencias
           type: integer
     scheme: file
-    title: Insira um título humanamente legível para este recurso.
-title: Cbmmg_prevencao_vistoria
+    title: Prevenção e Vistoria
+title: Prevenção e Vistoria
